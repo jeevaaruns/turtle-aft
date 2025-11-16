@@ -1,0 +1,12 @@
+import turtle
+turtle.Screen().bgcolor('Aqua')
+my_pen=turtle.Turtle()
+ 
+my_pen.fd(100)
+my_pen.left(90)
+my_pen.fd(100)
+my_pen.left(90)
+my_pen.fd(100)
+my_pen.left(90)
+my_pen.fd(100)
+my_pen.left(90)
